@@ -26,6 +26,7 @@ target addresses.
 corresponding numeric range and sends the ranges to the GPU for efficient matching.
 
 ### Prefix Search Example with Stride
+<img width="1555" height="692" alt="Animation" src="https://github.com/user-attachments/assets/32c02477-9f6e-49b9-a6b5-69d80efb2f5b" />
 
 ```sh
 BitCrack.exe -b 64 -t 128 -p 256 --prefix 6 --keyspace ef65c7ee5671:fffffffffffffffffff --stride ef65c7ee5671 1PWo3JeB9jrGwfHDNpdGK54CRas7fsVzXU
