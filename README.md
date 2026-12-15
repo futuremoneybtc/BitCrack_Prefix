@@ -3,7 +3,7 @@ _Hunt for Bitcoin private keys._
 
 It is a modified version of [BitCrack](https://github.com/brichard19/BitCrack) by [brichard19](https://github.com/brichard19),
 based on [bitcrack2-by-Kanha-Vishva](https://github.com/Mari01d/bitcrack2-by-Kanha-Vishva),
-with random-stride, X-point, and Base58 prefix-range search support.
+with Base58 prefix-range search support.
 
 Thank you him for his hardwork.
 
