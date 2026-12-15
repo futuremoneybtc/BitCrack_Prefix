@@ -10,7 +10,7 @@ Thank you him for his hardwork.
 ## Note: It's a experimental project.
 # Changes 
 
-- Changes is below Everything else is same as original BitCrack and bitcrack2-by-Kanha-Vishva.
+- Changes is below, Everything else is same as original BitCrack and bitcrack2-by-Kanha-Vishva.
 
 ## Base58 Prefix Search
 
@@ -26,7 +26,7 @@ target addresses.
 `--prefix 5` uses the first five characters of every target address. The program converts each prefix into its
 corresponding numeric range and sends the ranges to the GPU for efficient matching.
 
-### Prefix Search Example
+### Prefix Search Example with Stride
 
 ```sh
 BitCrack.exe -b 64 -t 128 -p 256 --prefix 6 --keyspace ef65c7ee5671:fffffffffffffffffff --stride ef65c7ee5671 1PWo3JeB9jrGwfHDNpdGK54CRas7fsVzXU
@@ -67,9 +67,6 @@ BitCrack.exe -b 64 -t 128 -p 256 --prefix 6 --keyspace ef65c7ee5671:ffffffffffff
 [DEV: NVIDIA GeForce G 1060/4095MB] [K: F6E0F63CBF8106E5671 (76 bit), C: 96.437015 %] [I: EF65C7EE5671 (48 bit), 1] [T: 1] [S: 37.53 MK/s] [276,824,064 (29 bit)] [00:00:05]
 [2026-12-15.15:04:57] [Info] Reached end of keyspace
 ```
-
-This searches the selected keyspace for generated addresses beginning with the same five-character prefix as the
-target address.
 
 Multiple target addresses can be supplied:
 
@@ -112,7 +109,7 @@ BitCrack.exe -b 64 -t 128 -p 256 --prefix 6 --keyspace ef65c7ee5671:ffffffffffff
 [2026-12-15.15:06:00] [Info] Reached end of keyspace
 ```
 
-Targets can also be loaded from a file containing one address per line:
+Multiple targets can also be loaded from a file containing one address per line:
 
 ```sh
 BitCrack.exe -b 64 -t 128 -p 256 -i 256PuzzleAddresses.txt --prefix 7 --keyspace 2433cdc079d23:fffffffffffffffffff --stride 2433cdc079d23
@@ -166,6 +163,7 @@ Prefix search behavior:
 
 This project is based on:
 
+- Original code by @kanhavishva, which can be found in https://codesandbox.io/p/sandbox/kanhavishvabitcrack2-l758l
 - [`Mari01d/bitcrack2-by-Kanha-Vishva`](https://github.com/Mari01d/bitcrack2-by-Kanha-Vishva)
 - [`brichard19/BitCrack`](https://github.com/brichard19/BitCrack)
 
