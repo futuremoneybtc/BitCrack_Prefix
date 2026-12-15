@@ -1,5 +1,4 @@
 # BitCrack_Prefix
-_Hunt for Bitcoin private keys._
 
 It is a modified version of [BitCrack](https://github.com/brichard19/BitCrack) by [brichard19](https://github.com/brichard19),
 based on [bitcrack2-by-Kanha-Vishva](https://github.com/Mari01d/bitcrack2-by-Kanha-Vishva),
