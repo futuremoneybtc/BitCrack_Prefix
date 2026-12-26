@@ -25,6 +25,10 @@ target addresses.
 `--prefix 5` uses the first five characters of every target address. The program converts each prefix into its
 corresponding numeric range and sends the ranges to the GPU for efficient matching.
 
+### Discussion Thread
+- Bitcointalk - https://bitcointalk.org/index.php?topic=5604166.0
+- Youtube     - https://www.youtube.com/@CuriosityLabs888
+
 ### Prefix Search Example with Stride
 <img width="1555" height="692" alt="Animation" src="https://github.com/user-attachments/assets/32c02477-9f6e-49b9-a6b5-69d80efb2f5b" />
 
